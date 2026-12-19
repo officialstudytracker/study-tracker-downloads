@@ -1,0 +1,2108 @@
+{
+  "id": "upsc-2027",
+  "title": "UPSC (2027)",
+  "papers": {
+    "Prelims": "2027-05-23",
+    "Mains": "2027-08-20"
+  },
+  "subjects": [
+    "General Studies I",
+    "CSAT",
+    "Essay",
+    "GS I-IV",
+    "Optional I-II",
+    "Language papers"
+  ],
+  "version": 2,
+  "outline": {
+    "General Studies I": "# Polity and governance\nConstitution and Preamble\nFundamental Rights\nDirective Principles and duties\nConstitutional amendments\nParliament and legislative procedure\nUnion executive\nSupreme Court and judicial review\nFederal relations\nLocal government and municipalities\nElections and constitutional bodies\nEmergency provisions\nScheduled areas and tribal governance\nPublic policy and rights issues\n# History and national movement\nHarappan civilisation\nVedic society\nBuddhism and Jainism\nMauryan Empire\nGupta period\nEarly South Indian kingdoms\nMedieval kingdoms and Mughal rule\nArt and architecture\nBhakti and Sufi movements\nCompany expansion\nColonial economy and education\nRevolt of 1857\nSocial reform movements\nModerates and national movement\nGandhi and mass movements\nIndependence and partition\n# Geography\nEarth structure and rocks\nLandforms and drainage\nClimate and monsoons\nOceans and currents\nIndian physiography and maps\nAgriculture and soils\nGlobal resources and industries\nPopulation and migration\n# Economy and development\nNational income and growth\nInflation and monetary policy\nBanking and financial inclusion\nBudget and taxation\nTrade and balance of payments\nPoverty and unemployment\nDemography and welfare schemes\nSustainable development\n# Environment\nEcosystems and food webs\nDesert adaptations\nBiodiversity and conservation\nProtected areas and species\nPollution and waste\nClimate change and conventions\n# General science\nMechanics and energy\nMatter and chemistry\nCells and genetics\nHealth and disease\nSpace and navigation\nDigital technology\n# Current events\nNational affairs\nInternational affairs\nGovernment schemes and MPLADS\nReports and indices",
+    "CSAT": "# Comprehension\nMain idea\nInference and assumptions\nAuthor perspective\n# Logic\nSyllogisms and deductions\nSeating and arrangements\nRelationships and directions\nDecision making and problem solving\nInterpersonal communication\n# Numeracy and data\nNumber systems\nFractions and percentages\nRatios and proportion\nAverages and mixtures\nProfit and interest\nTime and work\nSpeed distance and time\nCounting and probability\nTables and graphs\nData sufficiency",
+    "Essay": "# Writing practice\nInterpret the topic\nBuild a multidimensional outline\nDevelop arguments and counterarguments\nWrite an introduction and conclusion\nTimed philosophical essay\nTimed social issue essay",
+    "GS I-IV": "# GS I · Heritage and society\nArt and architecture\nAncient India and geography\nVedic society\nMauryan Empire\nBuddhism\nGupta period\nHarappan civilisation\nMughal rule\nBhakti literature\nCompany expansion\nColonial education\nRevolt of 1857\nSocial reform movements\nGandhi and mass movements\nPost-independence consolidation\nWorld history and industrial revolution\nColonisation and political ideologies\nIndian society and diversity\nWomen and population\nPoverty and urbanisation\nGlobalisation and social empowerment\nCommunalism and secularism\nPhysical geography and resources\nEarthquakes and landslides\nClimate change and coastal hazards\n# GS II · Governance and international relations\nConstitution and amendments\nFederalism and local government\nSeparation of powers and judicial review\nParliament and state legislatures\nExecutive and judiciary\nRepresentation of the People Act\nConstitutional and statutory bodies\nWelfare and vulnerable groups\nEducation and public health\nPoverty and hunger\nTransparency and e-governance\nCivil services in democracy\nNeighbourhood and bilateral relations\nDiaspora and global institutions\n# GS III · Development and security\nGrowth and employment\nInclusive growth and budgets\nAgriculture and irrigation\nFarm subsidies and food security\nFood processing and land reform\nInfrastructure and investment\nScience technology and intellectual property\nConservation and impact assessment\nDisaster management\nExtremism and organised crime\nCybersecurity and money laundering\nBorder management and security agencies\n# GS IV · Ethics\nEthics and human values\nAttitude and persuasion\nIntegrity and civil service values\nEmotional intelligence\nMoral thinkers\nPublic service dilemmas\nAccountability and probity\nPublic funds and corruption\nEthics case studies",
+    "Optional I-II": "# Paper I · Replace with your optional syllabus\nMap Paper I units\nPractise Paper I answers\n# Paper II · Replace with your optional syllabus\nMap Paper II units\nPractise Paper II answers",
+    "Language papers": "# English\nComprehension and précis\nUsage and vocabulary\nShort essay\n# Indian language if applicable\nComprehension and précis\nVocabulary and grammar\nShort essay and translation"
+  },
+  "questions": [
+    {
+      "id": "u2017-0",
+      "subject": "General Studies I",
+      "year": "2017",
+      "tag": "Parliament",
+      "q": "Who counts as a private member in Parliament? Can such a member introduce a bill?",
+      "source": "https://www.unlockias.in/pdfs/pyq/upsc-prelims-2017.pdf#page=1",
+      "kind": "Prelims GS I · adapted"
+    },
+    {
+      "id": "u2017-1",
+      "subject": "GS I-IV",
+      "year": "2017",
+      "tag": "Gupta period",
+      "q": "Assess Gupta coins as works of art. Did later coinage sustain the same standards?",
+      "source": "https://clarityupsc.com/assets/pdfs/mains/UPSC_Mains_2017_GS-I_Question_Paper_ClarityUPSC.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2017-2",
+      "subject": "GS I-IV",
+      "year": "2017",
+      "tag": "Company expansion",
+      "q": "How did political power fragment in India in the middle of the eighteenth century?",
+      "source": "https://clarityupsc.com/assets/pdfs/mains/UPSC_Mains_2017_GS-I_Question_Paper_ClarityUPSC.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2018-0",
+      "subject": "General Studies I",
+      "year": "2018",
+      "tag": "Desert adaptations",
+      "q": "Which leaf adaptations help desert plants retain water? Explain the mechanism.",
+      "source": "https://www.unlockias.in/pdfs/pyq/upsc-prelims-2018.pdf#page=1",
+      "kind": "Prelims GS I · adapted"
+    },
+    {
+      "id": "u2018-1",
+      "subject": "GS I-IV",
+      "year": "2018",
+      "tag": "Art and architecture",
+      "q": "Why is protecting India’s artistic heritage urgent? Recommend safeguards.",
+      "source": "https://www.unlockias.in/pdfs/mains/upsc-mains-2018.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2018-2",
+      "subject": "GS I-IV",
+      "year": "2018",
+      "tag": "Gandhi",
+      "q": "Where do Gandhian ideas still apply in contemporary India?",
+      "source": "https://www.unlockias.in/pdfs/mains/upsc-mains-2018.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2019-0",
+      "subject": "General Studies I",
+      "year": "2019",
+      "tag": "Constitutional amendments",
+      "q": "Which amendments concerned election disputes and the judicial appointments commission? Identify the judicial review issues.",
+      "source": "https://www.vajiraoinstitute.com/assets/study-materials/pdfs/upsc-pyq/archive/new/UPSC_2019_GS_Prelims_Answer_Key_Updated.pdf#page=13",
+      "kind": "Prelims GS I · adapted"
+    },
+    {
+      "id": "u2019-1",
+      "subject": "GS I-IV",
+      "year": "2019",
+      "tag": "Art and architecture",
+      "q": "Trace Central Asian and Greek influences in Gandhara sculpture.",
+      "source": "https://clarityupsc.com/assets/pdfs/mains/UPSC_Mains_2019_GS-I_Question_Paper_ClarityUPSC.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2019-2",
+      "subject": "GS I-IV",
+      "year": "2019",
+      "tag": "Revolt of 1857",
+      "q": "How did earlier local uprisings prepare the ground for 1857?",
+      "source": "https://clarityupsc.com/assets/pdfs/mains/UPSC_Mains_2019_GS-I_Question_Paper_ClarityUPSC.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2020-0",
+      "subject": "General Studies I",
+      "year": "2020",
+      "tag": "MPLADS",
+      "q": "Consider durable assets, unspent balances and district inspection. How does MPLADS treat each?",
+      "source": "https://www.unlockias.in/pdfs/pyq/upsc-prelims-2020.pdf#page=1",
+      "kind": "Prelims GS I · adapted"
+    },
+    {
+      "id": "u2020-1",
+      "subject": "GS I-IV",
+      "year": "2020",
+      "tag": "Art and architecture",
+      "q": "What can rock-cut monuments reveal about early Indian society and art?",
+      "source": "https://www.aspireias.com/uploads/mains/previous-question-papers/2020/GS-PAPER-1-2020.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2020-2",
+      "subject": "GS I-IV",
+      "year": "2020",
+      "tag": "Buddhism",
+      "q": "Assess how Pala patronage shaped Buddhist traditions.",
+      "source": "https://www.aspireias.com/uploads/mains/previous-question-papers/2020/GS-PAPER-1-2020.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2021-0",
+      "subject": "General Studies I",
+      "year": "2021",
+      "tag": "Directive Principles",
+      "q": "Which constitutional principle addresses excessive concentration of wealth?",
+      "source": "https://byjus.com/free-ias-prep/polity-questions-upsc-prelims/",
+      "kind": "Prelims GS I · adapted"
+    },
+    {
+      "id": "u2021-1",
+      "subject": "GS I-IV",
+      "year": "2021",
+      "tag": "Bhakti",
+      "q": "What distinguishes Bhakti writing, and how did it shape culture?",
+      "source": "https://www.unlockias.in/pdfs/mains/upsc-mains-2021.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2021-2",
+      "subject": "GS I-IV",
+      "year": "2021",
+      "tag": "Social reform",
+      "q": "Compare the contributions of Young Bengal and Brahmo Samaj to reform.",
+      "source": "https://www.unlockias.in/pdfs/mains/upsc-mains-2021.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2022-0",
+      "subject": "General Studies I",
+      "year": "2022",
+      "tag": "Scheduled areas",
+      "q": "What protection can a Fifth Schedule designation give tribal communities against transfers of land?",
+      "source": "https://www.preplord.com/upsc-pyq/gs1-subject-year/indian-polity-governance/2022",
+      "kind": "Prelims GS I · adapted"
+    },
+    {
+      "id": "u2022-1",
+      "subject": "GS I-IV",
+      "year": "2022",
+      "tag": "Art and architecture",
+      "q": "Read medieval temple carvings as evidence of everyday social relations.",
+      "source": "https://forumias.com/blog/wp-content/uploads/2022/09/UPSC-MAINS-2022-GS-1-Question-Paper.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2022-2",
+      "subject": "GS I-IV",
+      "year": "2022",
+      "tag": "Company expansion",
+      "q": "Why did Company forces defeat larger armies despite relying on Indian recruits?",
+      "source": "https://forumias.com/blog/wp-content/uploads/2022/09/UPSC-MAINS-2022-GS-1-Question-Paper.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2023-0",
+      "subject": "General Studies I",
+      "year": "2023",
+      "tag": "Fundamental Rights",
+      "q": "Which early amendment responded to court decisions on fundamental rights? Explain why.",
+      "source": "https://upscmadeeasy.com/wp-content/uploads/2023/06/CSEP-2023-Answer-Key.pdf#page=10",
+      "kind": "Prelims GS I · adapted"
+    },
+    {
+      "id": "u2023-1",
+      "subject": "GS I-IV",
+      "year": "2023",
+      "tag": "Ancient India",
+      "q": "How did geography influence the emergence of ancient Indian settlements and states?",
+      "source": "https://amritaias.com/wp-content/uploads/2023/09/GS1-UPSC-Mains-2023.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2023-2",
+      "subject": "GS I-IV",
+      "year": "2023",
+      "tag": "Gandhi",
+      "q": "Compare Gandhi and Tagore on nationalism and education.",
+      "source": "https://amritaias.com/wp-content/uploads/2023/09/GS1-UPSC-Mains-2023.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2024-0",
+      "subject": "General Studies I",
+      "year": "2024",
+      "tag": "Municipalities",
+      "q": "Identify the parts of the Constitution covering municipalities, emergencies and amendment procedure.",
+      "source": "https://www.unlockias.in/pdfs/pyq/upsc-prelims-2024.pdf#page=35",
+      "kind": "Prelims GS I · adapted"
+    },
+    {
+      "id": "u2024-1",
+      "subject": "GS I-IV",
+      "year": "2024",
+      "tag": "Vedic society",
+      "q": "Compare the social and economic organisation of the early and later Vedic periods.",
+      "source": "https://www.insightsonindia.com/2024/09/21/upsc-mains-question-paper-2024-general-studies-1/",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2024-2",
+      "subject": "GS I-IV",
+      "year": "2024",
+      "tag": "Art and architecture",
+      "q": "Assess Pallava contributions to South Indian art and writing.",
+      "source": "https://www.insightsonindia.com/2024/09/21/upsc-mains-question-paper-2024-general-studies-1/",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2025-0",
+      "subject": "General Studies I",
+      "year": "2025",
+      "tag": "Amendments",
+      "q": "Which changes concerning the Union List, state executive powers and governor’s terms require state ratification?",
+      "source": "https://cdn-images.prepp.in/public/image/UPSC_Prelims_GS_Paper_1_Question_Paper_2025_SET_B__e6bf6a667efcedc15e7ed31d12298360.pdf#page=20",
+      "kind": "Prelims GS I · adapted"
+    },
+    {
+      "id": "u2025-1",
+      "subject": "GS I-IV",
+      "year": "2025",
+      "tag": "Harappan",
+      "q": "What do Harappan buildings reveal about city planning and construction?",
+      "source": "https://digitallylearn.com/wp-content/uploads/dl-pyq/v20261118b/mains/2025/pdf/upsc-mains-2025-question-papers.pdf#page=2",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2025-2",
+      "subject": "GS I-IV",
+      "year": "2025",
+      "tag": "Mughal",
+      "q": "How did Akbar draw together different religious traditions?",
+      "source": "https://digitallylearn.com/wp-content/uploads/dl-pyq/v20261118b/mains/2025/pdf/upsc-mains-2025-question-papers.pdf#page=2",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2026-0",
+      "subject": "General Studies I",
+      "year": "2026",
+      "tag": "Fundamental Rights",
+      "q": "What does the term law include under Article 13? Consider customs and executive orders.",
+      "source": "https://battleias.com/prelims-pyq/2026/gs1/polity/",
+      "kind": "Prelims GS I · adapted"
+    },
+    {
+      "id": "u2026-1",
+      "subject": "GS I-IV",
+      "year": "2026",
+      "tag": "Mauryan",
+      "q": "How do Ashoka’s inscriptions help historians reconstruct Mauryan rule?",
+      "source": "https://clarityupsc.com/assets/pdfs/mains/UPSC_Mains_2026_GS-I_Question_Paper_ClarityUPSC.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2026-2",
+      "subject": "GS I-IV",
+      "year": "2026",
+      "tag": "Colonial education",
+      "q": "How did Macaulay’s Minute influence education and administration under colonial rule?",
+      "source": "https://clarityupsc.com/assets/pdfs/mains/UPSC_Mains_2026_GS-I_Question_Paper_ClarityUPSC.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "mc0",
+      "kind": "Original practice",
+      "subject": "General Studies I",
+      "tag": "Constitution",
+      "q": "Which word in the Preamble describes a head of state chosen rather than hereditary?",
+      "answer": "Republic",
+      "options": [
+        "Monarchy",
+        "Federation",
+        "Republic"
+      ]
+    },
+    {
+      "id": "mc1",
+      "kind": "Original practice",
+      "subject": "General Studies I",
+      "tag": "Fundamental Rights",
+      "q": "Which article protects equality before law?",
+      "answer": "Article 14",
+      "options": [
+        "Article 32",
+        "Article 14",
+        "Article 19"
+      ]
+    },
+    {
+      "id": "mc2",
+      "kind": "Original practice",
+      "subject": "General Studies I",
+      "tag": "Parliament",
+      "q": "Which chamber can introduce a Money Bill?",
+      "answer": "Lok Sabha",
+      "options": [
+        "Lok Sabha",
+        "Rajya Sabha",
+        "Either chamber"
+      ]
+    },
+    {
+      "id": "mc3",
+      "kind": "Original practice",
+      "subject": "General Studies I",
+      "tag": "Inflation",
+      "q": "Which institution sets the policy repo rate through its Monetary Policy Committee?",
+      "answer": "RBI",
+      "options": [
+        "SEBI",
+        "Finance Commission",
+        "RBI"
+      ]
+    },
+    {
+      "id": "mc4",
+      "kind": "Original practice",
+      "subject": "CSAT",
+      "tag": "Percentages",
+      "q": "A price rises by 25% and then falls by 20%. What is the net change?",
+      "answer": "No change",
+      "options": [
+        "5% loss",
+        "No change",
+        "5% gain"
+      ]
+    },
+    {
+      "id": "mc5",
+      "kind": "Original practice",
+      "subject": "CSAT",
+      "tag": "Main idea",
+      "q": "A village saved water by repairing leaks before digging wells. What principle does this illustrate?",
+      "answer": "Reduce waste before adding supply",
+      "options": [
+        "Reduce waste before adding supply",
+        "Wells always waste water",
+        "Leaks are inevitable"
+      ]
+    },
+    {
+      "id": "mc6",
+      "kind": "Original practice",
+      "subject": "CSAT",
+      "tag": "Ratios",
+      "q": "A and B share 600 in the ratio 2 to 3. How much does A get?",
+      "answer": "240",
+      "options": [
+        "300",
+        "360",
+        "240"
+      ]
+    },
+    {
+      "id": "mc7",
+      "kind": "Original practice",
+      "subject": "CSAT",
+      "tag": "Averages",
+      "q": "The average of 8, 13 and x is 12. Find x.",
+      "answer": "15",
+      "options": [
+        "17",
+        "15",
+        "12"
+      ]
+    },
+    {
+      "id": "mc8",
+      "kind": "Original practice",
+      "subject": "CSAT",
+      "tag": "Time and work",
+      "q": "One worker takes 6 days, another 3. How long together at constant rates?",
+      "answer": "2 days",
+      "options": [
+        "2 days",
+        "4 days",
+        "3 days"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-0",
+      "tag": "Constitution and Preamble",
+      "q": "Which term in the Preamble refers to the ability to govern without external control?",
+      "kind": "Original practice",
+      "answer": "Sovereign",
+      "options": [
+        "Republic",
+        "Sovereign",
+        "Secular"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-1",
+      "tag": "Fundamental Rights",
+      "q": "Which right directly protects the freedom to practise and profess a religion?",
+      "kind": "Original practice",
+      "answer": "Freedom of religion",
+      "options": [
+        "Freedom of religion",
+        "Cultural rights",
+        "Right against exploitation"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-2",
+      "tag": "Directive Principles and duties",
+      "q": "Which part of the Constitution sets out principles for the State to pursue in policymaking?",
+      "kind": "Original practice",
+      "answer": "Part IV",
+      "options": [
+        "Part IV",
+        "Part III",
+        "Part IVA"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-3",
+      "tag": "Constitutional amendments",
+      "q": "Why would an amendment changing the distribution of legislative powers require state participation?",
+      "kind": "Original practice",
+      "answer": "It changes the federal balance",
+      "options": [
+        "It changes the federal balance",
+        "It changes only local taxes",
+        "It applies only during an emergency"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-4",
+      "tag": "Parliament and legislative procedure",
+      "q": "What distinguishes a parliamentary committee from a full sitting of Parliament?",
+      "kind": "Original practice",
+      "answer": "Detailed scrutiny by a smaller group",
+      "options": [
+        "Authority to appoint judges directly",
+        "Power to dissolve the House",
+        "Detailed scrutiny by a smaller group"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-5",
+      "tag": "Union executive",
+      "q": "Which body is collectively responsible to the Lok Sabha?",
+      "kind": "Original practice",
+      "answer": "Union Council of Ministers",
+      "options": [
+        "Rajya Sabha Secretariat",
+        "Finance Commission",
+        "Union Council of Ministers"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-6",
+      "tag": "Supreme Court and judicial review",
+      "q": "Which function lets courts examine the constitutional validity of state action?",
+      "kind": "Original practice",
+      "answer": "Judicial review",
+      "options": [
+        "Question Hour",
+        "Collective responsibility",
+        "Judicial review"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-7",
+      "tag": "Federal relations",
+      "q": "Which list permits both Parliament and state legislatures to make laws on its subjects?",
+      "kind": "Original practice",
+      "answer": "Concurrent List",
+      "options": [
+        "Union List alone",
+        "Concurrent List",
+        "State List alone"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-8",
+      "tag": "Local government and municipalities",
+      "q": "Which institution represents an urban area in local self-government?",
+      "kind": "Original practice",
+      "answer": "Municipality",
+      "options": [
+        "Zila Parishad",
+        "Municipality",
+        "Gram Sabha"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-9",
+      "tag": "Elections and constitutional bodies",
+      "q": "Which body conducts elections to the Lok Sabha?",
+      "kind": "Original practice",
+      "answer": "Election Commission of India",
+      "options": [
+        "Finance Commission",
+        "Election Commission of India",
+        "State Election Commission"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-10",
+      "tag": "Emergency provisions",
+      "q": "Which emergency provision deals specifically with a breakdown of constitutional machinery in a state?",
+      "kind": "Original practice",
+      "answer": "President’s Rule",
+      "options": [
+        "President’s Rule",
+        "Financial Emergency",
+        "A parliamentary adjournment"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-11",
+      "tag": "Scheduled areas and tribal governance",
+      "q": "Which constitutional schedule provides for autonomous councils in specified tribal areas of the Northeast?",
+      "kind": "Original practice",
+      "answer": "Sixth Schedule",
+      "options": [
+        "Sixth Schedule",
+        "Tenth Schedule",
+        "Eighth Schedule"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-12",
+      "tag": "Public policy and rights issues",
+      "q": "Which measure most directly helps an excluded applicant challenge a rejected welfare claim?",
+      "kind": "Original practice",
+      "answer": "A time-bound appeal with stated reasons",
+      "options": [
+        "A time-bound appeal with stated reasons",
+        "A larger advertising budget",
+        "A higher enrolment target"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-13",
+      "tag": "Harappan civilisation",
+      "q": "Which feature best indicates coordinated urban planning at Harappan sites?",
+      "kind": "Original practice",
+      "answer": "Connected street drains",
+      "options": [
+        "Isolated stone tools",
+        "Loose pottery fragments",
+        "Connected street drains"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-14",
+      "tag": "Vedic society",
+      "q": "Which sources are most directly associated with early Vedic ritual hymns?",
+      "kind": "Original practice",
+      "answer": "Rigvedic verses",
+      "options": [
+        "Ashokan edicts",
+        "Sangam poems",
+        "Rigvedic verses"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-15",
+      "tag": "Buddhism and Jainism",
+      "q": "What did both Buddhism and Jainism challenge in their early historical setting?",
+      "kind": "Original practice",
+      "answer": "The centrality of Vedic sacrificial ritual",
+      "options": [
+        "The possibility of liberation",
+        "All forms of ethical discipline",
+        "The centrality of Vedic sacrificial ritual"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-16",
+      "tag": "Mauryan Empire",
+      "q": "Which evidence most directly conveys Ashoka’s own public messages?",
+      "kind": "Original practice",
+      "answer": "Rock and pillar edicts",
+      "options": [
+        "Chola temple records",
+        "Rock and pillar edicts",
+        "Mughal farmans"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-17",
+      "tag": "Gupta period",
+      "q": "Which source would best help reconstruct royal claims about Samudragupta’s campaigns?",
+      "kind": "Original practice",
+      "answer": "Prayaga Prashasti",
+      "options": [
+        "Arthashastra alone",
+        "Prayaga Prashasti",
+        "Ain-i-Akbari"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-18",
+      "tag": "Early South Indian kingdoms",
+      "q": "Which literary corpus is especially useful for studying the early Tamil kingdoms?",
+      "kind": "Original practice",
+      "answer": "Sangam poetry",
+      "options": [
+        "Vedic Brahmanas",
+        "Sangam poetry",
+        "Persian court chronicles"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-19",
+      "tag": "Medieval kingdoms and Mughal rule",
+      "q": "In Mughal administration, what did a mansab primarily indicate?",
+      "kind": "Original practice",
+      "answer": "Rank in imperial service",
+      "options": [
+        "Rank in imperial service",
+        "A type of temple tower",
+        "An ocean trade route"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-20",
+      "tag": "Art and architecture",
+      "q": "What is a gopuram in a South Indian temple complex?",
+      "kind": "Original practice",
+      "answer": "A monumental gateway tower",
+      "options": [
+        "A monumental gateway tower",
+        "A temple tank",
+        "A prayer manuscript"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-21",
+      "tag": "Bhakti and Sufi movements",
+      "q": "Which practice helped devotional poetry reach wider audiences?",
+      "kind": "Original practice",
+      "answer": "Use of local languages",
+      "options": [
+        "Use of local languages",
+        "Exclusive reliance on court records",
+        "Restriction to legal decrees"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-22",
+      "tag": "Company expansion",
+      "q": "Under the subsidiary alliance system, which arrangement reduced the autonomy of Indian rulers?",
+      "kind": "Original practice",
+      "answer": "Accepting British troops at the ruler’s expense",
+      "options": [
+        "Ending British military involvement",
+        "Giving rulers control over British foreign policy",
+        "Accepting British troops at the ruler’s expense"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-23",
+      "tag": "Colonial economy and education",
+      "q": "What does deindustrialisation in the colonial context generally describe?",
+      "kind": "Original practice",
+      "answer": "Decline of traditional manufacturing employment",
+      "options": [
+        "Expansion of artisan exports everywhere",
+        "Abolition of land revenue",
+        "Decline of traditional manufacturing employment"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-24",
+      "tag": "Revolt of 1857",
+      "q": "Which city became a symbolic centre of the 1857 revolt through Bahadur Shah Zafar?",
+      "kind": "Original practice",
+      "answer": "Delhi",
+      "options": [
+        "Bombay",
+        "Madras",
+        "Delhi"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-25",
+      "tag": "Social reform movements",
+      "q": "Which issue was central to Ishwar Chandra Vidyasagar’s reform efforts?",
+      "kind": "Original practice",
+      "answer": "Widow remarriage",
+      "options": [
+        "Factory tariffs",
+        "Widow remarriage",
+        "Salt taxation"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-26",
+      "tag": "Moderates and national movement",
+      "q": "Which method was characteristic of the early Moderate phase of the Congress?",
+      "kind": "Original practice",
+      "answer": "Petitions and constitutional agitation",
+      "options": [
+        "A nationwide salt march",
+        "Petitions and constitutional agitation",
+        "Armed guerrilla campaigns"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-27",
+      "tag": "Gandhi and mass movements",
+      "q": "Which movement began with Gandhi’s march to Dandi?",
+      "kind": "Original practice",
+      "answer": "Civil Disobedience Movement",
+      "options": [
+        "Non-Cooperation Movement",
+        "Civil Disobedience Movement",
+        "Quit India Movement"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-28",
+      "tag": "Independence and partition",
+      "q": "Which plan announced in June 1947 outlined partition and the transfer of power?",
+      "kind": "Original practice",
+      "answer": "Mountbatten Plan",
+      "options": [
+        "Mountbatten Plan",
+        "Cripps proposals",
+        "Wavell Plan"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-29",
+      "tag": "Earth structure and rocks",
+      "q": "What type of rock forms when magma cools and solidifies?",
+      "kind": "Original practice",
+      "answer": "Igneous",
+      "options": [
+        "Igneous",
+        "Sedimentary",
+        "Metamorphic"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-30",
+      "tag": "Landforms and drainage",
+      "q": "Why does a river often deposit sediment as it enters a lake?",
+      "kind": "Original practice",
+      "answer": "Flow velocity decreases",
+      "options": [
+        "Flow velocity decreases",
+        "Gravity stops acting",
+        "Sediment becomes more soluble"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-31",
+      "tag": "Climate and monsoons",
+      "q": "Why does the windward side of a mountain often receive more rain?",
+      "kind": "Original practice",
+      "answer": "Moist air rises and cools",
+      "options": [
+        "Descending air cools by compression",
+        "Wind permanently stops at the slope",
+        "Moist air rises and cools"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-32",
+      "tag": "Oceans and currents",
+      "q": "Which process commonly brings nutrient-rich deep water to the surface?",
+      "kind": "Original practice",
+      "answer": "Upwelling",
+      "options": [
+        "Evaporation",
+        "Tidal locking",
+        "Upwelling"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-33",
+      "tag": "Indian physiography and maps",
+      "q": "Which range separates much of the Deccan Plateau from the western coastal plain?",
+      "kind": "Original practice",
+      "answer": "Western Ghats",
+      "options": [
+        "Aravalli Range",
+        "Eastern Himalayas",
+        "Western Ghats"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-34",
+      "tag": "Agriculture and soils",
+      "q": "Which property helps black soil retain moisture?",
+      "kind": "Original practice",
+      "answer": "High clay content",
+      "options": [
+        "Absence of fine particles",
+        "High clay content",
+        "High coarse sand content"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-35",
+      "tag": "Global resources and industries",
+      "q": "Which location factor generally matters most for a plant processing highly perishable produce?",
+      "kind": "Original practice",
+      "answer": "Proximity to farms",
+      "options": [
+        "Proximity to coal alone",
+        "Proximity to farms",
+        "Distance from all roads"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-36",
+      "tag": "Population and migration",
+      "q": "A town attracts workers with better employment prospects. What kind of migration factor is this?",
+      "kind": "Original practice",
+      "answer": "Pull factor",
+      "options": [
+        "Natural population increase",
+        "Pull factor",
+        "Push factor at the origin"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-37",
+      "tag": "National income and growth",
+      "q": "Which measure removes the effect of changes in the price level from GDP growth?",
+      "kind": "Original practice",
+      "answer": "Real GDP growth",
+      "options": [
+        "Real GDP growth",
+        "Nominal GDP growth",
+        "Current-price turnover"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-38",
+      "tag": "Inflation and monetary policy",
+      "q": "All else equal, what is a likely effect of increasing policy interest rates?",
+      "kind": "Original practice",
+      "answer": "New borrowing tends to get costlier",
+      "options": [
+        "New borrowing tends to get costlier",
+        "New borrowing automatically becomes free",
+        "Prices of every good fall immediately"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-39",
+      "tag": "Banking and financial inclusion",
+      "q": "Which action best demonstrates financial inclusion?",
+      "kind": "Original practice",
+      "answer": "Providing affordable accounts in underserved villages",
+      "options": [
+        "Providing affordable accounts in underserved villages",
+        "Reducing rural access to branches",
+        "Restricting payment services to large firms"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-40",
+      "tag": "Budget and taxation",
+      "q": "Which is an example of capital expenditure by a government?",
+      "kind": "Original practice",
+      "answer": "Building a public bridge",
+      "options": [
+        "Paying routine office rent",
+        "Paying interest on existing debt",
+        "Building a public bridge"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-41",
+      "tag": "Trade and balance of payments",
+      "q": "Which transaction is recorded as a service export by India?",
+      "kind": "Original practice",
+      "answer": "An Indian firm sells software support to a foreign client",
+      "options": [
+        "India buys machinery abroad",
+        "An Indian resident buys a foreign bond",
+        "An Indian firm sells software support to a foreign client"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-42",
+      "tag": "Poverty and unemployment",
+      "q": "When some workers can leave a farm without reducing output, which condition may exist?",
+      "kind": "Original practice",
+      "answer": "Disguised unemployment",
+      "options": [
+        "Full employment",
+        "Seasonal inflation",
+        "Disguised unemployment"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-43",
+      "tag": "Demography and welfare schemes",
+      "q": "Which change generally lowers a population’s dependency ratio in the short run?",
+      "kind": "Original practice",
+      "answer": "A rise in the working-age share",
+      "options": [
+        "A fall in the working-age share alone",
+        "A rise in the working-age share",
+        "A rise in the dependent share alone"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-44",
+      "tag": "Sustainable development",
+      "q": "Which practice best protects future water availability?",
+      "kind": "Original practice",
+      "answer": "Matching withdrawals to groundwater recharge",
+      "options": [
+        "Draining wetlands for short-term output",
+        "Matching withdrawals to groundwater recharge",
+        "Increasing extraction regardless of recharge"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-45",
+      "tag": "Ecosystems and food webs",
+      "q": "Which organisms convert dead organic matter into simpler substances in an ecosystem?",
+      "kind": "Original practice",
+      "answer": "Decomposers",
+      "options": [
+        "Top predators alone",
+        "Decomposers",
+        "Primary consumers alone"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-46",
+      "tag": "Desert adaptations",
+      "q": "Which plant feature generally reduces water loss in hot, dry areas?",
+      "kind": "Original practice",
+      "answer": "A thick waxy cuticle",
+      "options": [
+        "A thick waxy cuticle",
+        "Permanently open stomata",
+        "Large thin leaves with no cuticle"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-47",
+      "tag": "Biodiversity and conservation",
+      "q": "Which is an example of in situ conservation?",
+      "kind": "Original practice",
+      "answer": "Protecting a species in its natural habitat",
+      "options": [
+        "Protecting a species in its natural habitat",
+        "Keeping seeds in a laboratory bank",
+        "Breeding only in a zoo"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-48",
+      "tag": "Protected areas and species",
+      "q": "What is the main ecological role of a wildlife corridor?",
+      "kind": "Original practice",
+      "answer": "Connecting fragmented habitats",
+      "options": [
+        "Connecting fragmented habitats",
+        "Separating all breeding populations",
+        "Replacing protected areas with roads"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-49",
+      "tag": "Pollution and waste",
+      "q": "What can happen after a large input of nutrients into a lake?",
+      "kind": "Original practice",
+      "answer": "Algal growth followed by oxygen depletion",
+      "options": [
+        "Permanent oxygen enrichment",
+        "Immediate elimination of all microbes",
+        "Algal growth followed by oxygen depletion"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-50",
+      "tag": "Climate change and conventions",
+      "q": "What is the principal aim of climate change mitigation?",
+      "kind": "Original practice",
+      "answer": "Reduce emissions or increase carbon uptake",
+      "options": [
+        "Only repair damage after floods",
+        "Only relocate coastal households",
+        "Reduce emissions or increase carbon uptake"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-51",
+      "tag": "Mechanics and energy",
+      "q": "A moving object doubles its speed at unchanged mass. What happens to its kinetic energy?",
+      "kind": "Original practice",
+      "answer": "It becomes four times as large",
+      "options": [
+        "It doubles",
+        "It stays the same",
+        "It becomes four times as large"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-52",
+      "tag": "Matter and chemistry",
+      "q": "Which example is a physical change?",
+      "kind": "Original practice",
+      "answer": "Melting ice",
+      "options": [
+        "Burning charcoal",
+        "Melting ice",
+        "Rusting iron"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-53",
+      "tag": "Cells and genetics",
+      "q": "Which cell structure is the main site of protein synthesis?",
+      "kind": "Original practice",
+      "answer": "Ribosome",
+      "options": [
+        "Cell membrane",
+        "Ribosome",
+        "Lysosome"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-54",
+      "tag": "Health and disease",
+      "q": "Which kind of pathogen causes influenza?",
+      "kind": "Original practice",
+      "answer": "Virus",
+      "options": [
+        "Protozoan",
+        "Virus",
+        "Fungus"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-55",
+      "tag": "Space and navigation",
+      "q": "What does a satellite navigation receiver use to estimate distances to satellites?",
+      "kind": "Original practice",
+      "answer": "Signal travel time",
+      "options": [
+        "Signal travel time",
+        "Satellite colour",
+        "Solar panel area"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-56",
+      "tag": "Digital technology",
+      "q": "Which property distinguishes a digital signal?",
+      "kind": "Original practice",
+      "answer": "Information represented by discrete values",
+      "options": [
+        "Information represented by discrete values",
+        "An uninterrupted range of possible values only",
+        "A compulsory absence of electrical components"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-57",
+      "tag": "National affairs",
+      "q": "A national policy is announced. Which source best verifies its exact provisions?",
+      "kind": "Original practice",
+      "answer": "The issuing ministry’s notification",
+      "options": [
+        "The issuing ministry’s notification",
+        "An unattributed graphic",
+        "A prediction made before the announcement"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-58",
+      "tag": "International affairs",
+      "q": "Which source best confirms what countries agreed to at a summit?",
+      "kind": "Original practice",
+      "answer": "The final joint declaration",
+      "options": [
+        "A draft circulated before talks",
+        "A commentator’s prediction",
+        "The final joint declaration"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-59",
+      "tag": "Government schemes and MPLADS",
+      "q": "What should you verify first when comparing eligibility across government schemes?",
+      "kind": "Original practice",
+      "answer": "Current operational guidelines",
+      "options": [
+        "The colour of the logo",
+        "The advertising slogan",
+        "Current operational guidelines"
+      ]
+    },
+    {
+      "subject": "General Studies I",
+      "id": "original-0-60",
+      "tag": "Reports and indices",
+      "q": "Two annual rankings use different methodologies. What should you check before inferring improvement?",
+      "kind": "Original practice",
+      "answer": "Changes in indicators and weights",
+      "options": [
+        "Only the new rank",
+        "Only the number of pages",
+        "Changes in indicators and weights"
+      ]
+    },
+    {
+      "subject": "CSAT",
+      "id": "original-1-0",
+      "tag": "Main idea",
+      "q": "A town opened a reading room, but attendance grew only after evening hours were added. Which lesson is best supported?",
+      "kind": "Original practice",
+      "answer": "Access depends partly on convenient timing",
+      "options": [
+        "Access depends partly on convenient timing",
+        "Reading rooms are always unpopular",
+        "Evening hours reduce literacy"
+      ]
+    },
+    {
+      "subject": "CSAT",
+      "id": "original-1-1",
+      "tag": "Inference and assumptions",
+      "q": "Every school in a district has a library. Which conclusion follows?",
+      "kind": "Original practice",
+      "answer": "A district school has a library",
+      "options": [
+        "Every child reads daily",
+        "Every library serves only students",
+        "A district school has a library"
+      ]
+    },
+    {
+      "subject": "CSAT",
+      "id": "original-1-2",
+      "tag": "Author perspective",
+      "q": "An author welcomes online learning but warns about unequal access. Which description fits best?",
+      "kind": "Original practice",
+      "answer": "Supportive with reservations",
+      "options": [
+        "Unconditionally opposed",
+        "Indifferent to access",
+        "Supportive with reservations"
+      ]
+    },
+    {
+      "subject": "CSAT",
+      "id": "original-1-3",
+      "tag": "Syllogisms and deductions",
+      "q": "All poets are readers. No reader is asleep. Which follows?",
+      "kind": "Original practice",
+      "answer": "No poet is asleep",
+      "options": [
+        "All readers are poets",
+        "Some poets are asleep",
+        "No poet is asleep"
+      ]
+    },
+    {
+      "subject": "CSAT",
+      "id": "original-1-4",
+      "tag": "Seating and arrangements",
+      "q": "A, B and C sit in a row. B sits immediately to the left of C and A is not at an end. What follows?",
+      "kind": "Original practice",
+      "answer": "The arrangement is impossible",
+      "options": [
+        "C must be in the middle",
+        "The arrangement is impossible",
+        "A must be on the left"
+      ]
+    },
+    {
+      "subject": "CSAT",
+      "id": "original-1-5",
+      "tag": "Relationships and directions",
+      "q": "Walk 4 km north, 3 km east and 4 km south. Where are you relative to the start?",
+      "kind": "Original practice",
+      "answer": "3 km east",
+      "options": [
+        "7 km east",
+        "3 km east",
+        "4 km south"
+      ]
+    },
+    {
+      "subject": "CSAT",
+      "id": "original-1-6",
+      "tag": "Decision making and problem solving",
+      "q": "Two villages need a water tanker. Which information most helps decide a fair emergency schedule?",
+      "kind": "Original practice",
+      "answer": "Current water supply and vulnerable households in each village",
+      "options": [
+        "The order in which villages appear on a map",
+        "Current water supply and vulnerable households in each village",
+        "The age of the village names"
+      ]
+    },
+    {
+      "subject": "CSAT",
+      "id": "original-1-7",
+      "tag": "Interpersonal communication",
+      "q": "Which response checks that you correctly understood a complaint?",
+      "kind": "Original practice",
+      "answer": "Summarise it and ask the speaker to confirm",
+      "options": [
+        "Summarise it and ask the speaker to confirm",
+        "Interrupt to give a solution",
+        "Repeat a fixed message"
+      ]
+    },
+    {
+      "subject": "CSAT",
+      "id": "original-1-8",
+      "tag": "Number systems",
+      "q": "What is the remainder when 7 to the power 4 is divided by 5?",
+      "kind": "Original practice",
+      "answer": "1",
+      "options": [
+        "1",
+        "2",
+        "4"
+      ]
+    },
+    {
+      "subject": "CSAT",
+      "id": "original-1-9",
+      "tag": "Fractions and percentages",
+      "q": "A student completes three fifths of a book. What percentage remains?",
+      "kind": "Original practice",
+      "answer": "40%",
+      "options": [
+        "40%",
+        "60%",
+        "35%"
+      ]
+    },
+    {
+      "subject": "CSAT",
+      "id": "original-1-10",
+      "tag": "Ratios and proportion",
+      "q": "If A to B is 2 to 3 and B to C is 6 to 5, what is A to C?",
+      "kind": "Original practice",
+      "answer": "4 to 5",
+      "options": [
+        "2 to 5",
+        "5 to 4",
+        "4 to 5"
+      ]
+    },
+    {
+      "subject": "CSAT",
+      "id": "original-1-11",
+      "tag": "Averages and mixtures",
+      "q": "Four scores average 60. A fifth score of 80 is added. What is the new average?",
+      "kind": "Original practice",
+      "answer": "64",
+      "options": [
+        "70",
+        "68",
+        "64"
+      ]
+    },
+    {
+      "subject": "CSAT",
+      "id": "original-1-12",
+      "tag": "Profit and interest",
+      "q": "An item bought for ₹800 is sold at a profit of 15%. What is the selling price?",
+      "kind": "Original practice",
+      "answer": "₹920",
+      "options": [
+        "₹900",
+        "₹940",
+        "₹920"
+      ]
+    },
+    {
+      "subject": "CSAT",
+      "id": "original-1-13",
+      "tag": "Time and work",
+      "q": "A completes a task in 12 days and B in 6 days. How long together at constant rates?",
+      "kind": "Original practice",
+      "answer": "4 days",
+      "options": [
+        "9 days",
+        "4 days",
+        "3 days"
+      ]
+    },
+    {
+      "subject": "CSAT",
+      "id": "original-1-14",
+      "tag": "Speed distance and time",
+      "q": "A bus covers 150 km in 3 hours and 90 km in 2 hours. What is its average speed?",
+      "kind": "Original practice",
+      "answer": "48 km/h",
+      "options": [
+        "50 km/h",
+        "48 km/h",
+        "47.5 km/h"
+      ]
+    },
+    {
+      "subject": "CSAT",
+      "id": "original-1-15",
+      "tag": "Counting and probability",
+      "q": "A bag contains 3 red and 2 blue balls. Two are drawn without replacement. What is the probability both are red?",
+      "kind": "Original practice",
+      "answer": "3/10",
+      "options": [
+        "1/5",
+        "3/10",
+        "9/25"
+      ]
+    },
+    {
+      "subject": "CSAT",
+      "id": "original-1-16",
+      "tag": "Tables and graphs",
+      "q": "Monthly sales are 60, 75 and 90 units. What is the increase from the first to third month as a percentage of the first?",
+      "kind": "Original practice",
+      "answer": "50%",
+      "options": [
+        "50%",
+        "30%",
+        "25%"
+      ]
+    },
+    {
+      "subject": "CSAT",
+      "id": "original-1-17",
+      "tag": "Data sufficiency",
+      "q": "Find the positive integer n. Statement I says n is even. Statement II says 3 < n < 5. Which is sufficient?",
+      "kind": "Original practice",
+      "answer": "II alone",
+      "options": [
+        "II alone",
+        "I alone",
+        "Both are needed"
+      ]
+    },
+    {
+      "subject": "Essay",
+      "id": "original-2-0",
+      "tag": "Interpret the topic",
+      "q": "For the essay “A map cannot decide the destination”, write two possible interpretations and choose a thesis that connects them.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "Essay",
+      "id": "original-2-1",
+      "tag": "Build a multidimensional outline",
+      "q": "Build a five-part outline on how a city can become kinder to its residents. Include one economic and one ethical angle.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "Essay",
+      "id": "original-2-2",
+      "tag": "Develop arguments and counterarguments",
+      "q": "Should convenience ever outweigh privacy? State a claim, the strongest objection and a reasoned response.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "Essay",
+      "id": "original-2-3",
+      "tag": "Write an introduction and conclusion",
+      "q": "Write a 70-word opening and a 70-word conclusion on the value of patient work. Make the conclusion return to your opening image.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "Essay",
+      "id": "original-2-4",
+      "tag": "Timed philosophical essay",
+      "q": "Write a timed essay on the difference between knowing what is right and having the courage to act on it.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "Essay",
+      "id": "original-2-5",
+      "tag": "Timed social issue essay",
+      "q": "Write a timed essay on whether a digital classroom can close the gap between urban and rural education.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-0",
+      "tag": "Art and architecture",
+      "q": "What can a temple tell us about regional power and patronage beyond its religious role? Use two examples.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-1",
+      "tag": "Ancient India and geography",
+      "q": "Explain how rivers, mountain passes and access to the sea influenced settlement and exchange in early India.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-2",
+      "tag": "Vedic society",
+      "q": "Compare the evidence for social and economic change between early and later Vedic society.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-3",
+      "tag": "Mauryan Empire",
+      "q": "How far can royal inscriptions help reconstruct the Mauryan state? Discuss what they leave out.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-4",
+      "tag": "Buddhism",
+      "q": "Trace the relationship between trade routes, monastic institutions and the spread of Buddhism.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-5",
+      "tag": "Gupta period",
+      "q": "Evaluate the idea of a Gupta golden age from the perspectives of science, art and social inequality.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-6",
+      "tag": "Harappan civilisation",
+      "q": "What does Harappan urban planning suggest about collective decision making? Explain the limits of the evidence.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-7",
+      "tag": "Mughal rule",
+      "q": "Examine the relationship between imperial authority and regional elites under the Mughals.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-8",
+      "tag": "Bhakti literature",
+      "q": "How did Bhakti poets use language and devotional practice to question social boundaries?",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-9",
+      "tag": "Company expansion",
+      "q": "Explain how a trading company acquired territorial authority in India. Identify two turning points.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-10",
+      "tag": "Colonial education",
+      "q": "Assess the intended and unintended political consequences of colonial education in India.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-11",
+      "tag": "Revolt of 1857",
+      "q": "Why did participation in the revolt of 1857 vary across regions and social groups?",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-12",
+      "tag": "Social reform movements",
+      "q": "Compare two nineteenth-century reform movements in their approaches to women’s education.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-13",
+      "tag": "Gandhi and mass movements",
+      "q": "How did Gandhi turn everyday economic grievances into national political campaigns?",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-14",
+      "tag": "Post-independence consolidation",
+      "q": "Discuss how the integration of princely states differed from the linguistic reorganisation of states.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-15",
+      "tag": "World history and industrial revolution",
+      "q": "Explain how industrialisation reshaped family life and urban labour in nineteenth-century Europe.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-16",
+      "tag": "Colonisation and political ideologies",
+      "q": "How did colonial rule influence the political ideas adopted by anti-colonial movements?",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-17",
+      "tag": "Indian society and diversity",
+      "q": "How do common institutions and diverse regional identities coexist in Indian society?",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-18",
+      "tag": "Women and population",
+      "q": "Analyse how female education and access to work affect population trends.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-19",
+      "tag": "Poverty and urbanisation",
+      "q": "Why can rapid urban economic growth coexist with persistent housing poverty?",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-20",
+      "tag": "Globalisation and social empowerment",
+      "q": "How has globalisation changed opportunities for one traditionally excluded social group?",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-21",
+      "tag": "Communalism and secularism",
+      "q": "Suggest ways a district administration can reduce communal tensions while respecting pluralism.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-22",
+      "tag": "Physical geography and resources",
+      "q": "How do relief and rainfall jointly influence settlement and resource use in India?",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-23",
+      "tag": "Earthquakes and landslides",
+      "q": "Compare the contribution of natural processes and construction practices to Himalayan landslides.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-24",
+      "tag": "Climate change and coastal hazards",
+      "q": "Why are low-lying coastal communities vulnerable to sea level rise? Compare two adaptation strategies.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-25",
+      "tag": "Constitution and amendments",
+      "q": "Explain how the amendment process balances constitutional stability with democratic change.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-26",
+      "tag": "Federalism and local government",
+      "q": "Why does formal devolution sometimes fail to give local bodies meaningful autonomy?",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-27",
+      "tag": "Separation of powers and judicial review",
+      "q": "Explain how judicial review can maintain constitutional checks while respecting institutional boundaries.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-28",
+      "tag": "Parliament and state legislatures",
+      "q": "How do legislative committees improve scrutiny of public expenditure? Identify one limitation.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-29",
+      "tag": "Executive and judiciary",
+      "q": "Discuss two safeguards that help maintain judicial independence and executive accountability.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-30",
+      "tag": "Representation of the People Act",
+      "q": "Explain why electoral transparency is critical for meaningful political competition.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-31",
+      "tag": "Constitutional and statutory bodies",
+      "q": "Compare a constitutional body and a statutory body in terms of their powers and accountability.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-32",
+      "tag": "Welfare and vulnerable groups",
+      "q": "Design a grievance mechanism for a welfare scheme that excludes eligible families without digital records.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-33",
+      "tag": "Education and public health",
+      "q": "How can better primary health services improve school attendance in rural districts?",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-34",
+      "tag": "Poverty and hunger",
+      "q": "Why can adequate food production coexist with childhood undernutrition? Give two policy responses.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-35",
+      "tag": "Transparency and e-governance",
+      "q": "Assess the benefits and risks of putting all welfare applications online.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-36",
+      "tag": "Civil services in democracy",
+      "q": "How can civil servants remain politically neutral while implementing elected governments’ priorities?",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-37",
+      "tag": "Neighbourhood and bilateral relations",
+      "q": "Analyse the role of cross-border connectivity in India’s relations with one neighbouring country.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-38",
+      "tag": "Diaspora and global institutions",
+      "q": "Evaluate the contribution of the Indian diaspora to foreign policy and development.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-39",
+      "tag": "Growth and employment",
+      "q": "What explains economic growth without an equivalent increase in secure employment?",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-40",
+      "tag": "Inclusive growth and budgets",
+      "q": "How would you evaluate whether a state budget makes growth more inclusive?",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-41",
+      "tag": "Agriculture and irrigation",
+      "q": "Compare the benefits and limits of micro-irrigation in a water-stressed district.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-42",
+      "tag": "Farm subsidies and food security",
+      "q": "How might changes in farm incentives affect crop diversity and long-term food security?",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-43",
+      "tag": "Food processing and land reform",
+      "q": "Explain how land fragmentation affects small farmers’ ability to participate in food processing supply chains.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-44",
+      "tag": "Infrastructure and investment",
+      "q": "Identify two risks in public-private infrastructure projects and explain who should bear each risk.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-45",
+      "tag": "Science technology and intellectual property",
+      "q": "How can innovation policy reward inventors while keeping essential technologies accessible?",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-46",
+      "tag": "Conservation and impact assessment",
+      "q": "What information should a public hearing consider before approving a project in a sensitive habitat?",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-47",
+      "tag": "Disaster management",
+      "q": "Design a district flood preparedness plan with a clear role for community organisations.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-48",
+      "tag": "Extremism and organised crime",
+      "q": "How can local institutions help prevent youth recruitment into violent movements?",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-49",
+      "tag": "Cybersecurity and money laundering",
+      "q": "How should agencies coordinate to protect citizens and trace proceeds from online fraud while respecting privacy?",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-50",
+      "tag": "Border management and security agencies",
+      "q": "Compare the challenges of managing a densely populated land border and a maritime frontier.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-51",
+      "tag": "Ethics and human values",
+      "q": "Distinguish a personal value from a professional duty using an example from public service.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-52",
+      "tag": "Attitude and persuasion",
+      "q": "How would you persuade residents to segregate waste without relying solely on penalties?",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-53",
+      "tag": "Integrity and civil service values",
+      "q": "An honest officer follows procedure despite a manifestly unfair outcome. Evaluate the officer’s integrity and possible alternatives.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-54",
+      "tag": "Emotional intelligence",
+      "q": "How can an officer use self-awareness and empathy during a heated public meeting?",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-55",
+      "tag": "Moral thinkers",
+      "q": "Compare two moral thinkers on whether a good outcome can justify a questionable means.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-56",
+      "tag": "Public service dilemmas",
+      "q": "A district needs immediate relief supplies, but the fastest supplier is a relative of the officer in charge. What should the officer disclose and do?",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-57",
+      "tag": "Accountability and probity",
+      "q": "Can publishing expenditure data alone ensure probity? Explain the role of social audits and redress.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-58",
+      "tag": "Public funds and corruption",
+      "q": "An audit finds repeated delays and unexplained expenditure. How would you distinguish poor capacity from corruption?",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "GS I-IV",
+      "id": "original-3-59",
+      "tag": "Ethics case studies",
+      "q": "A contractor offers to finish a damaged school before the monsoon if the inspection is waived. Identify stakeholders, assess alternatives and justify a decision.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "Optional I-II",
+      "id": "original-4-0",
+      "tag": "Map Paper I units",
+      "q": "Choose a core concept from the first unit of your optional paper. Define it and draw a diagram connecting it to two later units.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "Optional I-II",
+      "id": "original-4-1",
+      "tag": "Practise Paper I answers",
+      "q": "Answer a past Paper I question in 150 words. Underline your central claim and the evidence supporting it.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "Optional I-II",
+      "id": "original-4-2",
+      "tag": "Map Paper II units",
+      "q": "Identify a Paper II topic that applies a Paper I theory. Explain the connection with one example.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "Optional I-II",
+      "id": "original-4-3",
+      "tag": "Practise Paper II answers",
+      "q": "Write a timed response to a Paper II question and assess it against the directive in the question.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "Language papers",
+      "id": "original-5-0",
+      "tag": "Comprehension and précis",
+      "q": "Choose a 300-word English editorial. Write a 100-word précis preserving the argument without adding your views.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "Language papers",
+      "id": "original-5-1",
+      "tag": "Usage and vocabulary",
+      "q": "Write five sentences illustrating agreement between subjects and verbs. Explain one exception.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "Language papers",
+      "id": "original-5-2",
+      "tag": "Short essay",
+      "q": "Write a 250-word English essay on a public place that changed how you see your community.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "Language papers",
+      "id": "original-5-3",
+      "tag": "Comprehension and précis",
+      "q": "Summarise a short editorial in your chosen Indian language in one third of its length.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "Language papers",
+      "id": "original-5-4",
+      "tag": "Vocabulary and grammar",
+      "q": "Write five sentences in your chosen Indian language using idioms, then explain each in plain language.",
+      "kind": "Original practice"
+    },
+    {
+      "subject": "Language papers",
+      "id": "original-5-5",
+      "tag": "Short essay and translation",
+      "q": "Translate a short paragraph from English to your chosen Indian language and back. Identify two places where meaning shifted.",
+      "kind": "Original practice"
+    },
+    {
+      "id": "ethics-2024-0",
+      "kind": "Mains GS IV · adapted",
+      "year": "2024",
+      "subject": "GS I-IV",
+      "tag": "Public service dilemmas",
+      "q": "A department uses an AI recommendation to allocate benefits. Discuss the ethical limits of relying on such a recommendation and the role of human judgement.",
+      "source": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iv-1-1.pdf"
+    },
+    {
+      "id": "ethics-2024-1",
+      "kind": "Mains GS IV · adapted",
+      "year": "2024",
+      "subject": "GS I-IV",
+      "tag": "Ethics and human values",
+      "q": "Which dimensions of ethics should influence a professional deciding how to act? Show how they might point in different directions.",
+      "source": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iv-1-1.pdf"
+    },
+    {
+      "id": "ethics-2024-2",
+      "kind": "Mains GS IV · adapted",
+      "year": "2024",
+      "subject": "GS I-IV",
+      "tag": "Moral thinkers",
+      "q": "Explain why a commitment to peace requires practical action, using examples of ethical leadership.",
+      "source": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iv-1-1.pdf"
+    },
+    {
+      "id": "ethics-2024-3",
+      "kind": "Mains GS IV · adapted",
+      "year": "2024",
+      "subject": "GS I-IV",
+      "tag": "Ethics and human values",
+      "q": "How can the pursuit of material gains turn an environmental problem into a question of ethics? Use climate change as your example.",
+      "source": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iv-1-1.pdf"
+    },
+    {
+      "id": "ethics-2025-4",
+      "kind": "Mains GS IV · adapted",
+      "year": "2025",
+      "subject": "GS I-IV",
+      "tag": "Ethics and human values",
+      "q": "Assess two ethical risks that arise when social media shapes public communication. Suggest responsible responses.",
+      "source": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iv-9.pdf"
+    },
+    {
+      "id": "ethics-2025-5",
+      "kind": "Mains GS IV · adapted",
+      "year": "2025",
+      "subject": "GS I-IV",
+      "tag": "Integrity and civil service values",
+      "q": "Why must constitutional morality be cultivated? Explain how an administrator can demonstrate it in practice.",
+      "source": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iv-9.pdf"
+    },
+    {
+      "id": "ethics-2025-6",
+      "kind": "Mains GS IV · adapted",
+      "year": "2025",
+      "subject": "GS I-IV",
+      "tag": "Public service dilemmas",
+      "q": "A proposed border project supports national security but crosses an ecologically fragile area. Evaluate the competing obligations when deciding on clearance.",
+      "source": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iv-9.pdf"
+    },
+    {
+      "id": "ethics-2025-7",
+      "kind": "Mains GS IV · adapted",
+      "year": "2025",
+      "subject": "GS I-IV",
+      "tag": "Accountability and probity",
+      "q": "How would you combine a workplace code of ethics with daily practices that encourage both compliance and personal responsibility?",
+      "source": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iv-9.pdf"
+    },
+    {
+      "id": "ethics-2025-8",
+      "kind": "Mains GS IV · adapted",
+      "year": "2025",
+      "subject": "GS I-IV",
+      "tag": "Public funds and corruption",
+      "q": "Public money is sometimes left unused and sometimes spent for the wrong purpose. Suggest different accountability measures for each problem.",
+      "source": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iv-9.pdf"
+    },
+    {
+      "id": "ethics-2026-9",
+      "kind": "Mains GS IV · adapted",
+      "year": "2026",
+      "subject": "GS I-IV",
+      "tag": "Integrity and civil service values",
+      "q": "A professor submits an AI-generated doctoral assessment under time pressure. Examine the professional duties at stake.",
+      "source": "https://upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-IV-1.pdf"
+    },
+    {
+      "id": "ethics-2026-10",
+      "kind": "Mains GS IV · adapted",
+      "year": "2026",
+      "subject": "GS I-IV",
+      "tag": "Public service dilemmas",
+      "q": "A large project threatens to displace a forest community. How should the administrator weigh the community’s interests against the proposed benefits?",
+      "source": "https://upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-IV-1.pdf"
+    },
+    {
+      "id": "ethics-2026-11",
+      "kind": "Mains GS IV · adapted",
+      "year": "2026",
+      "subject": "GS I-IV",
+      "tag": "Moral thinkers",
+      "q": "Apply Gandhi’s idea of trusteeship to a decision about distributing public resources fairly.",
+      "source": "https://upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-IV-1.pdf"
+    },
+    {
+      "id": "ethics-2026-12",
+      "kind": "Mains GS IV · adapted",
+      "year": "2026",
+      "subject": "GS I-IV",
+      "tag": "Accountability and probity",
+      "q": "When can an efficient office still fail its citizens? Explain how an administrator can balance efficiency with achieving the right public outcome.",
+      "source": "https://upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-IV-1.pdf"
+    },
+    {
+      "id": "ethics-2026-13",
+      "kind": "Mains GS IV · adapted",
+      "year": "2026",
+      "subject": "GS I-IV",
+      "tag": "Moral thinkers",
+      "q": "How should constitutional methods and civil disobedience be weighed in a democracy? Examine Ambedkar’s concern about the use of extra-constitutional means.",
+      "source": "https://upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-IV-1.pdf"
+    },
+    {
+      "id": "csat-2026-1",
+      "kind": "Prelims CSAT · adapted",
+      "year": "2026",
+      "subject": "CSAT",
+      "tag": "Data sufficiency",
+      "q": "Choose three different coins from ₹1, ₹2, ₹5, ₹10 and ₹20. Can you tell if ₹5 is among them? First clue: the total is composite. Second clue: the digits of the total add up to more than five. Test both clues separately and together, showing the possible totals.",
+      "source": "https://www.upsc.gov.in/uploads/2026/07/QP_CSP_2026_GENERAL_STUDIES_PAPER-II_25052026.pdf"
+    }
+  ]
+}

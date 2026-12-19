@@ -2,10 +2,10 @@
   {
     "id": "upsc-2027",
     "title": "UPSC (2027)",
-    "version": 1,
+    "version": 2,
     "keywords": "UPSC CSE IAS IPS Civil Services Union Public Service Commission 2027",
-    "detail": "Prelims and Mains • editable outline, selected practice questions",
-    "file": "upsc-2027-v1.json",
-    "sha256": "21c2261192d35cca4b8fd72cbdfc997f894f1a4d232a23fad3bdaeb68d99a071"
+    "detail": "155 topics · 45 adapted past questions and 164 original drills",
+    "file": "upsc-2027-v2.json",
+    "sha256": "6db0bfc0723b10ea2a005d365d07b1dabdce36f9effda65de5786a6f489b793a"
   }
 ]
