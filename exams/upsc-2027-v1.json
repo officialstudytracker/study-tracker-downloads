@@ -1,0 +1,414 @@
+{
+  "id": "upsc-2027",
+  "title": "UPSC (2027)",
+  "papers": {
+    "Prelims": "2027-05-23",
+    "Mains": "2027-08-20"
+  },
+  "subjects": [
+    "General Studies I",
+    "CSAT",
+    "Essay",
+    "GS I-IV",
+    "Optional I-II",
+    "Language papers"
+  ],
+  "version": 1,
+  "outline": {
+    "General Studies I": "# Polity and governance\nConstitution and Preamble\nFundamental Rights\nDirective Principles and duties\nConstitutional amendments\nParliament and legislative procedure\nUnion executive\nSupreme Court and judicial review\nFederal relations\nLocal government and municipalities\nElections and constitutional bodies\nEmergency provisions\nScheduled areas and tribal governance\nPublic policy and rights issues\n# History and national movement\nHarappan civilisation\nVedic society\nBuddhism and Jainism\nMauryan Empire\nGupta period\nEarly South Indian kingdoms\nMedieval kingdoms and Mughal rule\nArt and architecture\nBhakti and Sufi movements\nCompany expansion\nColonial economy and education\nRevolt of 1857\nSocial reform movements\nModerates and national movement\nGandhi and mass movements\nIndependence and partition\n# Geography\nEarth structure and rocks\nLandforms and drainage\nClimate and monsoons\nOceans and currents\nIndian physiography and maps\nAgriculture and soils\nGlobal resources and industries\nPopulation and migration\n# Economy and development\nNational income and growth\nInflation and monetary policy\nBanking and financial inclusion\nBudget and taxation\nTrade and balance of payments\nPoverty and unemployment\nDemography and welfare schemes\nSustainable development\n# Environment\nEcosystems and food webs\nDesert adaptations\nBiodiversity and conservation\nProtected areas and species\nPollution and waste\nClimate change and conventions\n# General science\nMechanics and energy\nMatter and chemistry\nCells and genetics\nHealth and disease\nSpace and navigation\nDigital technology\n# Current events\nNational affairs\nInternational affairs\nGovernment schemes and MPLADS\nReports and indices",
+    "CSAT": "# Comprehension\nMain idea\nInference and assumptions\nAuthor perspective\n# Logic\nSyllogisms and deductions\nSeating and arrangements\nRelationships and directions\nDecision making and problem solving\nInterpersonal communication\n# Numeracy and data\nNumber systems\nFractions and percentages\nRatios and proportion\nAverages and mixtures\nProfit and interest\nTime and work\nSpeed distance and time\nCounting and probability\nTables and graphs\nData sufficiency",
+    "Essay": "# Writing practice\nInterpret the topic\nBuild a multidimensional outline\nDevelop arguments and counterarguments\nWrite an introduction and conclusion\nTimed philosophical essay\nTimed social issue essay",
+    "GS I-IV": "# GS I · Heritage and society\nArt and architecture\nAncient India and geography\nVedic society\nMauryan Empire\nBuddhism\nGupta period\nHarappan civilisation\nMughal rule\nBhakti literature\nCompany expansion\nColonial education\nRevolt of 1857\nSocial reform movements\nGandhi and mass movements\nPost-independence consolidation\nWorld history and industrial revolution\nColonisation and political ideologies\nIndian society and diversity\nWomen and population\nPoverty and urbanisation\nGlobalisation and social empowerment\nCommunalism and secularism\nPhysical geography and resources\nEarthquakes and landslides\nClimate change and coastal hazards\n# GS II · Governance and international relations\nConstitution and amendments\nFederalism and local government\nSeparation of powers and judicial review\nParliament and state legislatures\nExecutive and judiciary\nRepresentation of the People Act\nConstitutional and statutory bodies\nWelfare and vulnerable groups\nEducation and public health\nPoverty and hunger\nTransparency and e-governance\nCivil services in democracy\nNeighbourhood and bilateral relations\nDiaspora and global institutions\n# GS III · Development and security\nGrowth and employment\nInclusive growth and budgets\nAgriculture and irrigation\nFarm subsidies and food security\nFood processing and land reform\nInfrastructure and investment\nScience technology and intellectual property\nConservation and impact assessment\nDisaster management\nExtremism and organised crime\nCybersecurity and money laundering\nBorder management and security agencies\n# GS IV · Ethics\nEthics and human values\nAttitude and persuasion\nIntegrity and civil service values\nEmotional intelligence\nMoral thinkers\nPublic service dilemmas\nAccountability and probity\nPublic funds and corruption\nEthics case studies",
+    "Optional I-II": "# Paper I · Replace with your optional syllabus\nMap Paper I units\nPractise Paper I answers\n# Paper II · Replace with your optional syllabus\nMap Paper II units\nPractise Paper II answers",
+    "Language papers": "# English\nComprehension and précis\nUsage and vocabulary\nShort essay\n# Indian language if applicable\nComprehension and précis\nVocabulary and grammar\nShort essay and translation"
+  },
+  "questions": [
+    {
+      "id": "u2017-0",
+      "subject": "General Studies I",
+      "year": "2017",
+      "tag": "Parliament",
+      "q": "Who counts as a private member in Parliament? Can such a member introduce a bill?",
+      "source": "https://www.unlockias.in/pdfs/pyq/upsc-prelims-2017.pdf#page=1",
+      "kind": "Prelims GS I · adapted"
+    },
+    {
+      "id": "u2017-1",
+      "subject": "GS I-IV",
+      "year": "2017",
+      "tag": "Gupta period",
+      "q": "Assess Gupta coins as works of art. Did later coinage sustain the same standards?",
+      "source": "https://clarityupsc.com/assets/pdfs/mains/UPSC_Mains_2017_GS-I_Question_Paper_ClarityUPSC.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2017-2",
+      "subject": "GS I-IV",
+      "year": "2017",
+      "tag": "Company expansion",
+      "q": "How did political power fragment in India in the middle of the eighteenth century?",
+      "source": "https://clarityupsc.com/assets/pdfs/mains/UPSC_Mains_2017_GS-I_Question_Paper_ClarityUPSC.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2018-0",
+      "subject": "General Studies I",
+      "year": "2018",
+      "tag": "Desert adaptations",
+      "q": "Which leaf adaptations help desert plants retain water? Explain the mechanism.",
+      "source": "https://www.unlockias.in/pdfs/pyq/upsc-prelims-2018.pdf#page=1",
+      "kind": "Prelims GS I · adapted"
+    },
+    {
+      "id": "u2018-1",
+      "subject": "GS I-IV",
+      "year": "2018",
+      "tag": "Art and architecture",
+      "q": "Why is protecting India’s artistic heritage urgent? Recommend safeguards.",
+      "source": "https://www.unlockias.in/pdfs/mains/upsc-mains-2018.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2018-2",
+      "subject": "GS I-IV",
+      "year": "2018",
+      "tag": "Gandhi",
+      "q": "Where do Gandhian ideas still apply in contemporary India?",
+      "source": "https://www.unlockias.in/pdfs/mains/upsc-mains-2018.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2019-0",
+      "subject": "General Studies I",
+      "year": "2019",
+      "tag": "Constitutional amendments",
+      "q": "Which amendments concerned election disputes and the judicial appointments commission? Identify the judicial review issues.",
+      "source": "https://www.vajiraoinstitute.com/assets/study-materials/pdfs/upsc-pyq/archive/new/UPSC_2019_GS_Prelims_Answer_Key_Updated.pdf#page=13",
+      "kind": "Prelims GS I · adapted"
+    },
+    {
+      "id": "u2019-1",
+      "subject": "GS I-IV",
+      "year": "2019",
+      "tag": "Art and architecture",
+      "q": "Trace Central Asian and Greek influences in Gandhara sculpture.",
+      "source": "https://clarityupsc.com/assets/pdfs/mains/UPSC_Mains_2019_GS-I_Question_Paper_ClarityUPSC.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2019-2",
+      "subject": "GS I-IV",
+      "year": "2019",
+      "tag": "Revolt of 1857",
+      "q": "How did earlier local uprisings prepare the ground for 1857?",
+      "source": "https://clarityupsc.com/assets/pdfs/mains/UPSC_Mains_2019_GS-I_Question_Paper_ClarityUPSC.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2020-0",
+      "subject": "General Studies I",
+      "year": "2020",
+      "tag": "MPLADS",
+      "q": "Consider durable assets, unspent balances and district inspection. How does MPLADS treat each?",
+      "source": "https://www.unlockias.in/pdfs/pyq/upsc-prelims-2020.pdf#page=1",
+      "kind": "Prelims GS I · adapted"
+    },
+    {
+      "id": "u2020-1",
+      "subject": "GS I-IV",
+      "year": "2020",
+      "tag": "Art and architecture",
+      "q": "What can rock-cut monuments reveal about early Indian society and art?",
+      "source": "https://www.aspireias.com/uploads/mains/previous-question-papers/2020/GS-PAPER-1-2020.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2020-2",
+      "subject": "GS I-IV",
+      "year": "2020",
+      "tag": "Buddhism",
+      "q": "Assess how Pala patronage shaped Buddhist traditions.",
+      "source": "https://www.aspireias.com/uploads/mains/previous-question-papers/2020/GS-PAPER-1-2020.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2021-0",
+      "subject": "General Studies I",
+      "year": "2021",
+      "tag": "Directive Principles",
+      "q": "Which constitutional principle addresses excessive concentration of wealth?",
+      "source": "https://byjus.com/free-ias-prep/polity-questions-upsc-prelims/",
+      "kind": "Prelims GS I · adapted"
+    },
+    {
+      "id": "u2021-1",
+      "subject": "GS I-IV",
+      "year": "2021",
+      "tag": "Bhakti",
+      "q": "What distinguishes Bhakti writing, and how did it shape culture?",
+      "source": "https://www.unlockias.in/pdfs/mains/upsc-mains-2021.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2021-2",
+      "subject": "GS I-IV",
+      "year": "2021",
+      "tag": "Social reform",
+      "q": "Compare the contributions of Young Bengal and Brahmo Samaj to reform.",
+      "source": "https://www.unlockias.in/pdfs/mains/upsc-mains-2021.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2022-0",
+      "subject": "General Studies I",
+      "year": "2022",
+      "tag": "Scheduled areas",
+      "q": "What protection can a Fifth Schedule designation give tribal communities against transfers of land?",
+      "source": "https://www.preplord.com/upsc-pyq/gs1-subject-year/indian-polity-governance/2022",
+      "kind": "Prelims GS I · adapted"
+    },
+    {
+      "id": "u2022-1",
+      "subject": "GS I-IV",
+      "year": "2022",
+      "tag": "Art and architecture",
+      "q": "Read medieval temple carvings as evidence of everyday social relations.",
+      "source": "https://forumias.com/blog/wp-content/uploads/2022/09/UPSC-MAINS-2022-GS-1-Question-Paper.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2022-2",
+      "subject": "GS I-IV",
+      "year": "2022",
+      "tag": "Company expansion",
+      "q": "Why did Company forces defeat larger armies despite relying on Indian recruits?",
+      "source": "https://forumias.com/blog/wp-content/uploads/2022/09/UPSC-MAINS-2022-GS-1-Question-Paper.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2023-0",
+      "subject": "General Studies I",
+      "year": "2023",
+      "tag": "Fundamental Rights",
+      "q": "Which early amendment responded to court decisions on fundamental rights? Explain why.",
+      "source": "https://upscmadeeasy.com/wp-content/uploads/2023/06/CSEP-2023-Answer-Key.pdf#page=10",
+      "kind": "Prelims GS I · adapted"
+    },
+    {
+      "id": "u2023-1",
+      "subject": "GS I-IV",
+      "year": "2023",
+      "tag": "Ancient India",
+      "q": "How did geography influence the emergence of ancient Indian settlements and states?",
+      "source": "https://amritaias.com/wp-content/uploads/2023/09/GS1-UPSC-Mains-2023.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2023-2",
+      "subject": "GS I-IV",
+      "year": "2023",
+      "tag": "Gandhi",
+      "q": "Compare Gandhi and Tagore on nationalism and education.",
+      "source": "https://amritaias.com/wp-content/uploads/2023/09/GS1-UPSC-Mains-2023.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2024-0",
+      "subject": "General Studies I",
+      "year": "2024",
+      "tag": "Municipalities",
+      "q": "Identify the parts of the Constitution covering municipalities, emergencies and amendment procedure.",
+      "source": "https://www.unlockias.in/pdfs/pyq/upsc-prelims-2024.pdf#page=35",
+      "kind": "Prelims GS I · adapted"
+    },
+    {
+      "id": "u2024-1",
+      "subject": "GS I-IV",
+      "year": "2024",
+      "tag": "Vedic society",
+      "q": "Compare the social and economic organisation of the early and later Vedic periods.",
+      "source": "https://www.insightsonindia.com/2024/09/21/upsc-mains-question-paper-2024-general-studies-1/",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2024-2",
+      "subject": "GS I-IV",
+      "year": "2024",
+      "tag": "Art and architecture",
+      "q": "Assess Pallava contributions to South Indian art and writing.",
+      "source": "https://www.insightsonindia.com/2024/09/21/upsc-mains-question-paper-2024-general-studies-1/",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2025-0",
+      "subject": "General Studies I",
+      "year": "2025",
+      "tag": "Amendments",
+      "q": "Which changes concerning the Union List, state executive powers and governor’s terms require state ratification?",
+      "source": "https://cdn-images.prepp.in/public/image/UPSC_Prelims_GS_Paper_1_Question_Paper_2025_SET_B__e6bf6a667efcedc15e7ed31d12298360.pdf#page=20",
+      "kind": "Prelims GS I · adapted"
+    },
+    {
+      "id": "u2025-1",
+      "subject": "GS I-IV",
+      "year": "2025",
+      "tag": "Harappan",
+      "q": "What do Harappan buildings reveal about city planning and construction?",
+      "source": "https://digitallylearn.com/wp-content/uploads/dl-pyq/v20261118b/mains/2025/pdf/upsc-mains-2025-question-papers.pdf#page=2",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2025-2",
+      "subject": "GS I-IV",
+      "year": "2025",
+      "tag": "Mughal",
+      "q": "How did Akbar draw together different religious traditions?",
+      "source": "https://digitallylearn.com/wp-content/uploads/dl-pyq/v20261118b/mains/2025/pdf/upsc-mains-2025-question-papers.pdf#page=2",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2026-0",
+      "subject": "General Studies I",
+      "year": "2026",
+      "tag": "Fundamental Rights",
+      "q": "What does the term law include under Article 13? Consider customs and executive orders.",
+      "source": "https://battleias.com/prelims-pyq/2026/gs1/polity/",
+      "kind": "Prelims GS I · adapted"
+    },
+    {
+      "id": "u2026-1",
+      "subject": "GS I-IV",
+      "year": "2026",
+      "tag": "Mauryan",
+      "q": "How do Ashoka’s inscriptions help historians reconstruct Mauryan rule?",
+      "source": "https://clarityupsc.com/assets/pdfs/mains/UPSC_Mains_2026_GS-I_Question_Paper_ClarityUPSC.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "u2026-2",
+      "subject": "GS I-IV",
+      "year": "2026",
+      "tag": "Colonial education",
+      "q": "How did Macaulay’s Minute influence education and administration under colonial rule?",
+      "source": "https://clarityupsc.com/assets/pdfs/mains/UPSC_Mains_2026_GS-I_Question_Paper_ClarityUPSC.pdf#page=1",
+      "kind": "Mains GS I · adapted"
+    },
+    {
+      "id": "mc0",
+      "kind": "Original practice",
+      "subject": "General Studies I",
+      "tag": "Constitution",
+      "q": "Which word in the Preamble describes a head of state chosen rather than hereditary?",
+      "answer": "Republic",
+      "options": [
+        "Monarchy",
+        "Federation",
+        "Republic"
+      ]
+    },
+    {
+      "id": "mc1",
+      "kind": "Original practice",
+      "subject": "General Studies I",
+      "tag": "Fundamental Rights",
+      "q": "Which article protects equality before law?",
+      "answer": "Article 14",
+      "options": [
+        "Article 32",
+        "Article 14",
+        "Article 19"
+      ]
+    },
+    {
+      "id": "mc2",
+      "kind": "Original practice",
+      "subject": "General Studies I",
+      "tag": "Parliament",
+      "q": "Which chamber can introduce a Money Bill?",
+      "answer": "Lok Sabha",
+      "options": [
+        "Lok Sabha",
+        "Rajya Sabha",
+        "Either chamber"
+      ]
+    },
+    {
+      "id": "mc3",
+      "kind": "Original practice",
+      "subject": "General Studies I",
+      "tag": "Inflation",
+      "q": "Which institution sets the policy repo rate through its Monetary Policy Committee?",
+      "answer": "RBI",
+      "options": [
+        "SEBI",
+        "Finance Commission",
+        "RBI"
+      ]
+    },
+    {
+      "id": "mc4",
+      "kind": "Original practice",
+      "subject": "CSAT",
+      "tag": "Percentages",
+      "q": "A price rises by 25% and then falls by 20%. What is the net change?",
+      "answer": "No change",
+      "options": [
+        "5% loss",
+        "No change",
+        "5% gain"
+      ]
+    },
+    {
+      "id": "mc5",
+      "kind": "Original practice",
+      "subject": "CSAT",
+      "tag": "Main idea",
+      "q": "A village saved water by repairing leaks before digging wells. What principle does this illustrate?",
+      "answer": "Reduce waste before adding supply",
+      "options": [
+        "Reduce waste before adding supply",
+        "Wells always waste water",
+        "Leaks are inevitable"
+      ]
+    },
+    {
+      "id": "mc6",
+      "kind": "Original practice",
+      "subject": "CSAT",
+      "tag": "Ratios",
+      "q": "A and B share 600 in the ratio 2 to 3. How much does A get?",
+      "answer": "240",
+      "options": [
+        "300",
+        "360",
+        "240"
+      ]
+    },
+    {
+      "id": "mc7",
+      "kind": "Original practice",
+      "subject": "CSAT",
+      "tag": "Averages",
+      "q": "The average of 8, 13 and x is 12. Find x.",
+      "answer": "15",
+      "options": [
+        "17",
+        "15",
+        "12"
+      ]
+    },
+    {
+      "id": "mc8",
+      "kind": "Original practice",
+      "subject": "CSAT",
+      "tag": "Time and work",
+      "q": "One worker takes 6 days, another 3. How long together at constant rates?",
+      "answer": "2 days",
+      "options": [
+        "2 days",
+        "4 days",
+        "3 days"
+      ]
+    }
+  ]
+}
