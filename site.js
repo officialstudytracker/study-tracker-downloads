@@ -43,6 +43,19 @@ async function showRelease() {
     if (!apk || !/^v\d+\.\d+\.\d+$/.test(data.tag_name)) throw Error();
     const files = base + '/releases/download/' + data.tag_name + '/';
     link('download', files + 'Study-Tracker.apk');
+    if (data.assets.some(a => a.name === 'Study-Tracker-Campus.apk')) {
+      get('download').querySelector('span').textContent = 'Student APK';
+      const campus = document.createElement('a');
+      campus.className = 'primary';
+      campus.href = files + 'Study-Tracker-Campus.apk';
+      campus.textContent = 'Campus APK';
+      campus.setAttribute('aria-label', 'Download Campus for teachers and management');
+      get('download').after(campus);
+      const note = document.createElement('p');
+      note.className = 'meta';
+      note.textContent = 'Campus is for teachers and institution managers. Pilot checkout uses Razorpay test mode only.';
+      get('meta').after(note);
+    }
     get('meta').textContent = ['Free', data.tag_name, (apk.size / 1048576).toFixed(1) + ' MB', 'Android 7.0+'].join('  ·  ');
     get('version').textContent = 'Study Tracker ' + data.tag_name;
     get('notes').textContent = data.body || 'See the release history for details.';
